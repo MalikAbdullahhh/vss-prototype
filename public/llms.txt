@@ -1,0 +1,51 @@
+# Virtual Study Space
+
+> Online virtual study room platform for students: video study rooms, chat, Pomodoro timer, notes, file sharing and an AI study assistant. Clickable frontend prototype.
+
+Virtual Study Space is a BSCS Final Year Project at the University of Central Punjab (Spring 2026) by Abdullah Malik, Aima Ajmal and Malik M. Farhan (advisor: Dr. Saira Andleeb Gillani). This site is the clickable React + Vite frontend prototype (React Router, Recharts); login is simulated, so no account is needed. The full platform (Node/Express, MongoDB, Socket.IO, LiveKit video) is developed separately. Hosted on Cloudflare Workers by Fluxwright.
+
+## Features
+
+- Virtual study rooms with video, voice and text chat
+- AI study assistant: explain concepts, summarize documents, generate quizzes, paraphrase text
+- Pomodoro focus timer (25/5) and study planner
+- Notes editor and file sharing for study groups
+- AI-powered similarity check to avoid duplicate work across a team
+- XP, streaks, leaderboard and achievements
+
+## Pages
+
+- [Home](https://virtual-study-space.fluxwright.co/): What Virtual Study Space is, features and FAQ
+- [Log in (demo)](https://virtual-study-space.fluxwright.co/login): Simulated login into the prototype dashboard
+- [Source code](https://github.com/MalikAbdullahhh/vss-prototype): Public GitHub repository of the prototype
+
+## FAQ
+
+### What is Virtual Study Space?
+
+Virtual Study Space is an online virtual study room platform for university students. It brings group study rooms with video and chat, a Pomodoro timer, a study planner, notes, file sharing and an AI study assistant into one web app, so a study group does not have to juggle five different tools.
+
+### How do online study rooms work here?
+
+You create or join a room for a subject, then study together with video, voice and text chat. Inside the room everyone can share files and notes, and each member can run a 25-minute Pomodoro focus timer and track tasks in the study planner.
+
+### What can the AI study assistant do?
+
+The AI study assistant is designed to explain a concept, summarize a document, generate a quiz from a topic, paraphrase text and give study tips, so you can revise faster between group sessions.
+
+### Is this a study-with-me / online focus room?
+
+Yes. Rooms work like a study-with-me session: students keep each other accountable on camera while focusing in Pomodoro blocks, and XP, streaks, a leaderboard and achievements reward consistent study time.
+
+### Is Virtual Study Space free? Do I need an account?
+
+This site is a free, clickable frontend prototype. The login is simulated, so you can click "Log In" without real credentials and explore every screen. The full platform, with a real backend for accounts, live rooms and AI, is being built as the next stage of the project.
+
+### Who built Virtual Study Space?
+
+It is a BSCS Final Year Project at the University of Central Punjab (Spring 2026) by Abdullah Malik, Aima Ajmal and Malik M. Farhan, advised by Dr. Saira Andleeb Gillani. The prototype is built with React, Vite, React Router and Recharts and is hosted by Fluxwright.
+
+## About
+
+- Author: [Abdullah Malik](https://abdullahmalik.work), full-stack and AI developer and product designer ([GitHub](https://github.com/MalikAbdullahhh), [LinkedIn](https://www.linkedin.com/in/abdullahmalik7/))
+- Studio: [Fluxwright](https://www.fluxwright.co), a digital studio for AI agents, automation, websites, web and mobile apps

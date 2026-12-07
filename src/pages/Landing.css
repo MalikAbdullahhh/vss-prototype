@@ -179,6 +179,34 @@
   font-size: 13px;
 }
 
+.landing-eyebrow {
+  display: block;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--green);
+  margin-bottom: 14px;
+}
+
+.landing-faq {
+  padding: 72px 48px;
+  max-width: 860px; margin: 0 auto;
+}
+.landing-faq > h2 { font-size: 32px; font-weight: 800; text-align: center; margin-bottom: 32px; }
+.landing-faq-list { display: flex; flex-direction: column; gap: 12px; }
+.landing-faq-item {
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+}
+.landing-faq-item summary { font-weight: 700; font-size: 15px; cursor: pointer; }
+.landing-faq-item p { margin-top: 10px; color: var(--text-2); line-height: 1.7; font-size: 14px; }
+
+.landing-credit { margin-top: 6px; }
+.landing-credit a { color: var(--green-dark); font-weight: 600; }
+.landing-credit a:hover { text-decoration: underline; }
+
 @media (max-width: 900px) {
   .landing-hero { flex-direction: column; padding: 40px 24px; }
   .landing-headline { font-size: 48px; }
@@ -190,5 +218,5 @@
 @media (max-width: 600px) {
   .landing-headline { font-size: 36px; }
   .landing-features-grid { grid-template-columns: 1fr; }
-  .landing-features, .landing-team, .landing-banner { padding: 40px 20px; }
+  .landing-features, .landing-team, .landing-banner, .landing-faq { padding: 40px 20px; }
 }
